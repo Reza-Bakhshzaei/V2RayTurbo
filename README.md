@@ -2,20 +2,14 @@
 
 ### A Modern Android VPN Client Powered by Xray Core
 
-\<p align="center">
-&#x20; \<strong>Fast. Modern. Powerful.\</strong>
-\</p>
+**Fast. Modern. Powerful.**
 
-\<p align="center">
-&#x20; A modern Android VPN application built with Kotlin, Jetpack Compose, and the powerful Xray Core engine through libXray.
-\</p>
+A modern Android VPN application built with Kotlin, Jetpack Compose, and the powerful Xray Core engine through libXray.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge\&logo=android\&logoColor=white)" alt="Android"/>
-&#x20; \<img src="[https://img.shields.io/badge/Language-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white](https://img.shields.io/badge/Language-Kotlin-7F52FF?style=for-the-badge\&logo=kotlin\&logoColor=white)" alt="Kotlin"/>
-&#x20; \<img src="[https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge\&logo=jetpackcompose\&logoColor=white)" alt="Jetpack Compose"/>
-&#x20; \<img src="[https://img.shields.io/badge/Core-Xray-00AEEF?style=for-the-badge](https://img.shields.io/badge/Core-Xray-00AEEF?style=for-the-badge)" alt="Xray Core"/>
-\</p>
+
+
+\
+
 
 ---
 
@@ -29,7 +23,7 @@ Whether you want to manage multiple server configurations, test connection laten
 
 ## ⚡ Features
 
-- **Modern Dashboard** — A clean interface for managing your VPN connection and monitoring network activity.
+- **Modern Dashboard** — Manage VPN connections and monitor network activity.
 - **Multi-Protocol Support** — Support for popular proxy protocols and configurations.
 - **Server Management** — Import, organize, select, and manage server profiles.
 - **Ping Testing** — Test server connectivity and latency, compare results, and sort configurations by response time.
@@ -52,8 +46,6 @@ Whether you want to manage multiple server configurations, test connection laten
 
 ### Supported Transports & Security
 
-The application includes support for multiple Xray transport and security configurations, including:
-
 - TCP / RAW
 - WebSocket
 - gRPC
@@ -65,23 +57,11 @@ Actual compatibility depends on the protocol, transport, security settings, and 
 
 ## 📱 Screenshots
 
-\<p align="center">
-&#x20; \<i>Screenshots coming soon.\</i>
-\</p>
+Screenshots coming soon!
 
-\<!-- Add your screenshots to the screenshots/ directory and replace the placeholders below.
-
-\<p align="center">
-&#x20; \<img src="screenshots/dashboard.png" width="220"/>
-&#x20; \<img src="screenshots/profiles.png" width="220"/>
-&#x20; \<img src="screenshots/speed-test.png" width="220"/>
-&#x20; \<img src="screenshots/settings.png" width="220"/>
-\</p>
-\-->
+\<!-- Add screenshots to the screenshots/ directory and uncomment the section below.  ![Dashboard]\(screenshots/dashboard.png) ![Profiles]\(screenshots/profiles.png) ![Speed Test]\(screenshots/speed-test.png) ![Settings]\(screenshots/settings.png)  -->
 
 ## 🛠️ Built With
-
-V2Ray Turbo is developed using modern Android development technologies.
 
 | Technology               | Purpose                                    |
 | ------------------------ | ------------------------------------------ |
@@ -121,7 +101,7 @@ V2RayTurbo/
 └── README.md
 ```
 
-*The directory tree above illustrates the main architectural areas; exact contents may vary between versions.*
+*The directory tree illustrates the main architectural areas. Exact contents may vary between versions.*
 
 ## 📥 Installation
 
@@ -139,26 +119,26 @@ V2RayTurbo/
 ### Requirements
 
 - Android Studio
-- JDK compatible with the project Gradle configuration
+- JDK compatible with the project's Gradle configuration
 - Android SDK
 - Git
 
-### Clone the repository
+### Clone the Repository
 
 ```bash
 git clone https://github.com/Reza-Bakhshzaei/V2RayTurbo.git
 cd V2RayTurbo
 ```
 
-### Build the application
+### Build the Application
 
-On Windows:
+**Windows:**
 
 ```powershell
 .\gradlew.bat assembleDebug
 ```
 
-On Linux / macOS:
+**Linux / macOS:**
 
 ```bash
 ./gradlew assembleDebug
@@ -180,7 +160,7 @@ V2Ray Turbo is designed to establish VPN connections through the Android VPN Ser
 - VPN traffic is routed according to the active Xray configuration.
 - Connection and network statistics are used to display connection information.
 
-Please review the source code and the dependencies before using the application in sensitive environments.
+Please review the source code and dependencies before using the application in sensitive environments.
 
 ## 🗺️ Roadmap
 
@@ -196,8 +176,6 @@ Planned improvements and potential future features:
 ## 🤝 Contributing
 
 Contributions, bug reports, feature requests, and suggestions are welcome!
-
-If you want to contribute:
 
 1. Fork this repository.
 2. Create a feature branch.
@@ -233,6 +211,6 @@ Developer of V2Ray Turbo.
 
 ---
 
-\<p align="center">   \<strong>V2Ray Turbo\</strong>   \<br/>   \<i>Take control of your connection.\</i> \</p>
+**V2Ray Turbo — Take control of your connection.**
 
-\<p align="center">   ⭐ If you find this project useful, consider giving it a star! \</p>
+⭐ If you find this project useful, consider giving it a star!
