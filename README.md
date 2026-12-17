@@ -53,12 +53,6 @@ Whether you want to manage multiple server configurations, test connection laten
 
 Actual compatibility depends on the protocol, transport, security settings, and Xray Core capabilities.
 
-## 📱 Screenshots
-
-Screenshots coming soon!
-
-\<!-- Add screenshots to the screenshots/ directory and uncomment the section below.  ![Dashboard]\(screenshots/dashboard.png) ![Profiles]\(screenshots/profiles.png) ![Speed Test]\(screenshots/speed-test.png) ![Settings]\(screenshots/settings.png)  -->
-
 ## 🛠️ Built With
 
 | Technology               | Purpose                                    |
