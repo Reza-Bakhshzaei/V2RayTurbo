@@ -1,0 +1,65 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Rear orbit -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#174BFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M18,69 C5,78 14,91 34,88" />
+
+    <!-- Shield outer cyan -->
+    <path
+        android:fillColor="#00D9FF"
+        android:pathData="M54,5 L94,25 L91,62 C88,83 72,96 54,104 C36,96 20,83 17,62 L14,25 Z" />
+
+    <!-- Shield outer magenta side -->
+    <path
+        android:fillColor="#D000FF"
+        android:pathData="M54,5 L94,25 L91,62 C88,83 72,96 54,104 Z" />
+
+    <!-- Shield inner -->
+    <path
+        android:fillColor="#080B45"
+        android:pathData="M54,13 L86,29 L84,61 C81,78 68,89 54,96 C40,89 27,78 24,61 L22,29 Z" />
+
+    <!-- Inner blue glow -->
+    <path
+        android:fillColor="#102B91"
+        android:pathData="M24,30 L54,15 L54,95 C39,87 27,76 24,61 Z" />
+
+    <!-- Paper plane main face -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M29,49 L83,31 L57,76 Z" />
+
+    <!-- Paper plane cyan facet -->
+    <path
+        android:fillColor="#00DFFF"
+        android:pathData="M29,49 L57,76 L48,61 Z" />
+
+    <!-- Paper plane violet facet -->
+    <path
+        android:fillColor="#A000FF"
+        android:pathData="M57,76 L83,31 L68,82 Z" />
+
+    <!-- Front orbit -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00DFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M8,78 C29,98 79,82 99,47" />
+
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#E000FF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M75,82 C90,74 99,60 101,48" />
+
+</vector>
