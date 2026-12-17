@@ -8,8 +8,6 @@ A modern Android VPN application built with Kotlin, Jetpack Compose, and the pow
 
 
 
-\
-
 
 ---
 
